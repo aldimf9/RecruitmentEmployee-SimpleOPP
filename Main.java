@@ -1,0 +1,76 @@
+
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Running Program");
+        System.out.println("-----------------------------------------");
+        System.out.println("Candidate Employee");
+        CandidateEmployee candidate = new CandidateEmployee();
+        System.out.println("Insert data" + candidate.insertCandidateEmployee("Joko", 24));
+        System.out.println("Get data" + candidate.getListCandidateEmployee());
+        System.out.println("Update data" + candidate.updateCandidateEmployee(1, "Ridho", 23));
+        System.out.println("-----------------------------------------");
+        System.out.println("Job Vacancy");
+        JobVacancy job = new JobVacancy();
+        System.out.println("Insert data" + job.insertJobVacancy("CTO"));
+        System.out.println("Update data" + job.updateJobVacancy(1, "CEO"));
+        System.out.println("Get data" + job.getListJobVacancy());
+        System.out.println("-----------------------------------------");
+        System.out.println("Roadmap Job Vacancy");
+        RoadmapJobVacancy roadmap = new RoadmapJobVacancy();
+        System.out.println("Insert data" + roadmap.insertRoadmap(1, 1, "Applied"));
+        System.out.println("-----------------------------------------");
+        System.out.println("Certification Type");
+        CertificationType certificationType = new CertificationType();
+        System.out.println("Insert data" + certificationType.insertType("Workshop"));
+        System.out.println("Get data" + certificationType.getListType());
+        System.out.println("Update data" + certificationType.updateType(1, "Seminar"));
+        System.out.println("-----------------------------------------");
+        System.out.println("Organization Type");
+        OrganizationType organizationType = new OrganizationType();
+        System.out.println("Insert data" + organizationType.insertType("Inside Campus"));
+        System.out.println("Get data" + organizationType.getListType());
+        System.out.println("Update data" + organizationType.updateType(1,"Outside Campus"));
+        System.out.println("-----------------------------------------");
+        System.out.println("Professional Type");
+        ProfessionalType professionalType = new ProfessionalType();
+        System.out.println("Insert data" + professionalType.insertType("Internship"));
+        System.out.println("Get data" + professionalType.getListType());
+        System.out.println("Update data" + professionalType.updateType(1,"Full Time"));
+        System.out.println("-----------------------------------------");
+        System.out.println("Project Type");
+        ProjectType projectType = new ProjectType();
+        System.out.println("Insert data" + projectType.insertType("Homework"));
+        System.out.println("Get data" + projectType.getListType());
+        System.out.println("Update data" + projectType.updateType(1,"Competion"));
+        System.out.println("-----------------------------------------");
+        System.out.println("Certification");
+        Certification certificate = new Certification();
+        System.out.println("Insert data" + certificate.insertExperience("Workshop sql"));
+        System.out.println("Get data" + certificate.getListExperience());
+        System.out.println("Update data" + certificate.updateExperience(1, "workshop java"));
+        System.out.println("Delete data" + certificate.deleteExperience(1));
+        System.out.println("-----------------------------------------");
+        System.out.println("Organization");
+        Organization organization = new Organization();
+        System.out.println("Insert data" + organization.insertExperience("BEM ABC University"));
+        System.out.println("Get data" + organization.getListExperience());
+        System.out.println("Update data" + organization.updateExperience(1, "BEM CBA University"));
+        System.out.println("Delete data" + organization.deleteExperience(1));
+        System.out.println("-----------------------------------------");
+        System.out.println("Professional");
+        Professional professional = new Professional();
+        System.out.println("Insert data" + professional.insertExperience("Web Developer"));
+        System.out.println("Get data" + professional.getListExperience());
+        System.out.println("Update data" + professional.updateExperience(1, "Android Developer"));
+        System.out.println("Delete data" + professional.deleteExperience(1));
+        System.out.println("-----------------------------------------");
+        System.out.println("Project");
+        Project project = new Project();
+        System.out.println("Insert data" + project.insertExperience("AI with SVM"));
+        System.out.println("Get data" + project.getListExperience());
+        System.out.println("Update data" + project.updateExperience(1, "AI with CNN"));
+        System.out.println("Delete data" + project.deleteExperience(1));
+        System.out.println("-----------------------------------------");
+    }    
+}
